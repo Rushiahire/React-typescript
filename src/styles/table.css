@@ -1,0 +1,59 @@
+.table-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid black;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table thead {
+  background-color: rgb(204, 200, 200);
+  color: rgb(119, 60, 60);
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  border: 1px solid black;
+
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f3f4f6;
+  
+}
+
+.table tbody tr:hover {
+  background: #e5e7eb;
+  cursor: pointer;
+}
+
+.table th {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.table td {
+  font-size: 14px;
+  
+}
+
+.delete-cell {
+  cursor: pointer;
+  color: red;
+  font-weight: bold;
+  text-align: center !important; 
+}
+
+.delete-cell:hover {
+  color: darkred;
+}
